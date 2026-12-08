@@ -8,7 +8,7 @@ Dev Bhoomi Uttarakhand University (DBUU), Dehradun, offers a four-year B.Tech in
 
 What Is B.Tech Biotechnology?
 
-<a href="https://www.dbuu.ac.in/allied-sciences/btech-biotech.php"? target="_blank">B.Tech Biotechnology</a> is a four-year undergraduate programme that combines biological sciences with engineering and technological applications. It focuses on understanding living organisms, biological processes, cells, microorganisms, and genetic materials to develop innovative solutions for healthcare, agriculture, pharmaceuticals, food production, and environmental protection.
+B.Tech Biotechnology is a four-year undergraduate programme that combines biological sciences with engineering and technological applications. It focuses on understanding living organisms, biological processes, cells, microorganisms, and genetic materials to develop innovative solutions for healthcare, agriculture, pharmaceuticals, food production, and environmental protection.
 
 The programme introduces students to important scientific concepts such as molecular biology, microbiology, genetics, genetic engineering, cell biology, bioinformatics, and bioprocessing.
 
@@ -48,7 +48,7 @@ Biotechnological methods can support waste treatment, pollution management, micr
 
 What Will You Learn During the Programme?
 
-A <a href="https://www.dbuu.ac.in/allied-sciences/btech-biotech.php"? target="_blank">B.Tech Biotechnology</a> programme introduces students to fundamental and advanced areas of biological sciences and biotechnology. It helps them understand biological processes and their applications in different industries.
+A B.Tech Biotechnology programme introduces students to fundamental and advanced areas of biological sciences and biotechnology. It helps them understand biological processes and their applications in different industries.
 
 Some important learning areas highlighted in DBUU's programme information include:
 
